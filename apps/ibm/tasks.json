@@ -1,0 +1,21 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete project documentation",
+      "description": "Write comprehensive docs for the TODO app",
+      "completed": false,
+      "createdAt": "2025-12-15T16:45:35.777Z",
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "title": "Fix bugs in authentication",
+      "description": "",
+      "completed": true,
+      "createdAt": "2025-12-15T16:45:37.650Z",
+      "completedAt": "2025-12-15T16:45:50.911Z"
+    }
+  ],
+  "nextId": 4
+}
